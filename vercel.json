@@ -1,0 +1,7 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "installCommand": "",
+  "buildCommand": "test -f sripada-v9/index.html && test -f sripada-v9/privacy-policy/index.html",
+  "outputDirectory": "sripada-v9"
+}
